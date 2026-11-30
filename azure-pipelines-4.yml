@@ -72,7 +72,7 @@ stages:
     - task: AzureWebApp@1
       displayName: 'Deploy to Azure Web App'
       inputs:
-        azureSubscription: 'EmployeeServiceConnection'
+        azureSubscription: 'KrishServiceConnection'
         appType: 'webAppLinux'
         appName: 'KrishWebApp'
         package: '$(System.ArtifactsDirectory)/drop/*.zip'
